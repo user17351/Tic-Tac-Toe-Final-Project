@@ -1,1 +1,4 @@
 # Tic-Tac-Toe-Final-Project
+This is a small program for a fun player versus computer game of Tic Tac Toe.
+Running the program prompts the user to choose X or O as their icon. Once the player picks, they can choose any square (indicated by a number 1-9) to place a move. The computer then chooses a move variably influenced by the players move based on win or loss chance. Each game can end as a Win for the player, a Loss, or a Tie. After each match the user is prompted to choose to play again or end the session.
+Main features include a visual gameboard in the terminal that changes with each new move, a slightly randomized computer move logic that reduces the ability to predict the next move, and a simple coordinate system for choosing moves.
